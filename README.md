@@ -147,15 +147,6 @@ pytest -q
 - The market-map chart colours points by sector. PowerPoint shows the colours;
   the LibreOffice preview shows one colour.
 
-## AI-assisted workflow
-
-Built with AI assistance: the web research (finding and reading the reports),
-the code and the first drafts of the texts. The facts were read from the
-source pages with an AI tool, which can misread a table, so every row keeps
-its URL and claim text for checking. Tests and verification reviewed by
-hand; the 10-fact spot check in `docs/SPOT_CHECK.md` is the manual step that
-confirms the data against the sources.
-
 ## License
 
 MIT
