@@ -29,7 +29,7 @@ ND_FILL = PatternFill("solid", fgColor="EFEFEF")
 SCORE_FILL = PatternFill("solid", fgColor="E8F3EE")
 THIN = Side(style="thin", color="C8C8C8")
 BOX = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
-FIXED_TIME = datetime(2026, 12, 14)  # keeps the file byte-stable between builds
+FIXED_TIME = datetime(2026, 12, 14)  # fixed document dates, so rebuilds differ only in zip metadata
 
 # (header, field, kind) ; kind: text | t (tonnes) | pct | yes
 FACT_COLUMNS = [
