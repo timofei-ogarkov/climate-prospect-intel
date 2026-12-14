@@ -1,0 +1,31 @@
+"""Ranking rules and how sensitive the top 5 is to the n/d assumption."""
+from prioritise import eligible, rank, score_all, top, watch_list
+
+
+def test_top5_requires_coverage():
+    scores = score_all()
+    names = top(scores)
+    assert len(names) == 5
+    by = {s.company: s for s in scores}
+    assert all(eligible(by[n]) for n in names)
+
+
+def test_top5_current_result():
+    assert top(score_all()) == ["DHL Group", "Kuehne+Nagel", "Nestle", "Novartis", "Roche"]
+
+
+def test_low_coverage_goes_to_watch_list():
+    assert watch_list(score_all()) == ["Schaeffler"]
+
+
+def test_sensitivity_to_nd_assumption():
+    """Four of five names stay in the top 5 whether n/d counts as 0, 1.5 or 3."""
+    base = set(top(score_all()))
+    for gap in (0.0, 3.0):
+        assert len(base & set(top(score_all(), nd_gap=gap))) >= 4
+
+
+def test_ranking_is_deterministic():
+    a = [s.company for s in rank(score_all())]
+    b = [s.company for s in rank(score_all())]
+    assert a == b
