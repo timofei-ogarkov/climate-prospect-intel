@@ -42,3 +42,17 @@ def test_every_top5_and_watch_company_has_an_angle_backed_by_its_own_facts():
         ids = a["fact_ids"].split(";")
         assert ids and all(facts.get(i) == name for i in ids), name
         assert a["conversation"] and a["stakeholder_role"]
+
+
+def test_briefs_cite_only_existing_facts_of_their_company():
+    import re
+    from facts import ROOT, load_sources
+    facts = {r["fact_id"]: r["company"] for r in load_sources()}
+    expected = {"01_DHL_Group.md": "DHL Group", "02_Nestle.md": "Nestle", "03_Novartis.md": "Novartis"}
+    for fname, company in expected.items():
+        text = (ROOT / "briefs" / fname).read_text()
+        ids = re.findall(r"F\d{3}", text)
+        assert ids, fname
+        assert all(facts[i] == company for i in ids), fname
+        assert "Fictional scenario" in text
+        assert company in top(score_all())
