@@ -121,6 +121,11 @@ gap(score) = 3 - score,   gap(n/d) = 1.5 (neutral midpoint)
 Ties are broken by the higher maturity index (better data makes a discovery
 call easier), then alphabetically.
 
+**Eligibility for the top 5:** at least 4 of 5 criteria scored (coverage
+4/5 or 5/5). A low-confidence company can still rank high on priority, but
+mostly because of unknowns; it goes on a *research-first* watch list instead
+of the call list.
+
 ## Worked example (recalculate by hand)
 
 **Henkel** (facts F-rows for Henkel in `SOURCES.csv`):
