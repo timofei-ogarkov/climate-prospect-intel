@@ -8,9 +8,9 @@ the zone's manufacturing-engineering team.
 
 > A 24.5% net GHG reduction versus the 2018 baseline in 2025, against the
 > ambition to halve emissions by 2030 and reach net zero by 2050.
-> (F166, F168, F164; Nestle Creating Shared Value report 2025)
+> (F166, F168, F164; Nestle Creating Shared Value report 2025 and sustainability reporting page)
 
-In operations, 98.6% of electricity at manufacturing sites is renewable
+In operations, 98.6% of electricity at manufacturing sites, owned R&D centres and owned distribution centres is renewable
 (F170), and Scope 1 is 2.82 Mt against 0.22 Mt market-based Scope 2
 (F158, F159). The open operational item is heat, not electricity.
 
