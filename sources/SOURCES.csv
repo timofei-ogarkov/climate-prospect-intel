@@ -50,3 +50,74 @@ F048,Schaeffler,progress_basis,base year reset to 2025,2025 reporting year becom
 F049,Schaeffler,lever_onsite,yes,2030 target: 140 MWp of direct renewable production capacity,https://www.schaeffler.com/en/group/sustainability/sustainability-strategy/,undated,2026-12-14
 F050,Schaeffler,lever_efficiency,yes,2030 target: cumulative energy savings of 150 GWh per year,https://www.schaeffler.com/en/group/sustainability/sustainability-strategy/,undated,2026-12-14
 F051,Schaeffler,disclosure_note,Absolute Scope 1/2/3 values not located on pages reviewed,Press release and strategy page give targets and ratings but no emission values,https://www.mynewsdesk.com/se/schaeffler/pressreleases/schaeffler-publishes-2025-sustainability-statement-3435261,2026,2026-12-14
+F052,Roche,hq,"Basel, Switzerland","Headquarters: Basel, Switzerland",https://en.wikipedia.org/wiki/Roche_Holding,undated,2026-12-14
+F053,Roche,size,"103,249 employees (2024)","Employees: 103,249 (2024)",https://en.wikipedia.org/wiki/Roche_Holding,undated,2026-12-14
+F054,Roche,scope12_t,175000,Scope 1 and 2: 322 kt CO2e in 2022 to 175 kt CO2e in 2025,https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F055,Roche,scope3_t,5156000,"Scope 1-3: 5,331 kt CO2e in 2025, of which Scope 1+2 175 kt; Scope 3 = 5,156 kt (calculated)",https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F056,Roche,scope3_coverage,full,"Scope 1, 2 and 3 total reported (6,707 kt in 2022 to 5,331 kt in 2025)",https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F057,Roche,ghg_data_year,2025,Performance page reports 2025 values,https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F058,Roche,net_zero_target,2045,"Net zero GHG emissions across Scope 1, 2 and 3 by 2045",https://www.roche.com/investors/updates/inv-update-2025-04-02,2025,2026-12-14
+F059,Roche,net_zero_scope,value_chain,Net zero covers Scope 1-3 (90% absolute reduction by 2045),https://www.roche.com/investors/updates/inv-update-2025-04-02,2025,2026-12-14
+F060,Roche,interim_target,Scope 1+2 -70% and selected Scope 3 -22.5% by 2029 vs 2022,"Reduce absolute Scope 1&2 by 70% and Scope 3 (selected categories) by 22.5% by 2029, base 2022",https://www.roche.com/investors/updates/inv-update-2025-04-02,2025,2026-12-14
+F061,Roche,sbti_status,validated,Roche received SBTi validation of its near-term and long-term GHG targets (2 April 2025),https://www.roche.com/investors/updates/inv-update-2025-04-02,2025,2026-12-14
+F062,Roche,progress_pct,45.7,Scope 1+2 322 kt (2022) to 175 kt (2025) = 45.7% reduction (calculated),https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F063,Roche,progress_basis,Scope 1+2 vs 2022,Base year 2022,https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F064,Roche,renewable_share_pct,100,100% sustainable electricity across sites in 2025,https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F065,Roche,disclosure_note,No Scope 1 vs Scope 2 split and no PPA or efficiency detail on page reviewed,Performance page gives combined Scope 1+2 only,https://www.roche.com/investors/reports/sustainability-targets-and-performance,2026,2026-12-14
+F066,Novartis,hq,"Basel, Switzerland","Headquarters: Basel, Switzerland",https://en.wikipedia.org/wiki/Novartis,undated,2026-12-14
+F067,Novartis,size,"77,052 employees (2025)","Headcount 77,052 (2025)",https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F068,Novartis,scope1_t,198400,Gross Scope 1 2025: 198.4 thousand t CO2e (2024: 210.6),https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F069,Novartis,scope2_mb_t,15600,Gross market-based Scope 2 2025: 15.6 thousand t CO2e (2024: 29.8),https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F070,Novartis,scope12_t,214000,Scope 1 198.4 + Scope 2 15.6 thousand t = 214.0 thousand t (calculated),https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F071,Novartis,scope3_t,4146800,"Gross Scope 3 2025: 4,146.8 thousand t CO2e (2024: 4,282.2)",https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F072,Novartis,scope3_coverage,full,Gross Scope 3 total reported,https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F073,Novartis,ghg_data_year,2025,ESG data summary 2025,https://www.novartis.com/sites/novartis_com/files/novartis-esg-data-summary-2025.pdf,2026,2026-12-14
+F074,Novartis,net_zero_target,2040,Net-zero GHG emissions across the value chain by 2040,https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F075,Novartis,net_zero_scope,value_chain,Net zero covers the value chain,https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F076,Novartis,interim_target,Scope 1+2 -90% and Scope 3 -42% by 2030 vs 2022,"Cut absolute Scope 1+2 90% by 2030 and Scope 3 42% by 2030, base 2022",https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F077,Novartis,sbti_status,validated,Near- and long-term targets validated by SBTi,https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F078,Novartis,renewable_share_pct,100,100% of electricity sourced was renewable in 2025 (2024: 96%),https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F079,Novartis,lever_ppa,yes,Virtual PPAs in North America and the European Union,https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F080,Novartis,disclosure_note,No percentage progress vs 2022 base on pages reviewed,Climate page refers to Report on Nonfinancial Matters for performance against targets,https://www.novartis.com/esg/environmental-sustainability/climate,undated,2026-12-14
+F081,Merck KGaA,hq,"Darmstadt, Germany","Headquarters: Darmstadt, Germany",https://en.wikipedia.org/wiki/Merck_Group,undated,2026-12-14
+F082,Merck KGaA,size,"62,461 employees; EUR 21.1bn revenue (2025)","Employees 62,461 (2025); revenue EUR 21.10bn (2025)",https://en.wikipedia.org/wiki/Merck_Group,undated,2026-12-14
+F083,Merck KGaA,scope12_t,854908,"GHG emissions Scope 1 and 2: 854,908 t (2025); 1,085,124 t (2024)",https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/sst-sustainability-statement-emd-ar25.pdf,2026,2026-12-14
+F084,Merck KGaA,scope3_coverage,partial,Scope 3 reported as intensity only: 316 t CO2e per EUR million gross profit (2025),https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/sst-sustainability-statement-emd-ar25.pdf,2026,2026-12-14
+F085,Merck KGaA,ghg_data_year,2025,Sustainability statement 2025,https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/sst-sustainability-statement-emd-ar25.pdf,2026,2026-12-14
+F086,Merck KGaA,net_zero_target,2040,Intends to reach climate neutrality by 2040,https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/sst-sustainability-statement-emd-ar25.pdf,2026,2026-12-14
+F087,Merck KGaA,net_zero_scope,operations,Climate neutrality by 2040 refers to operations,https://www.emdgroup.com/en/news/science-based-targets-initiative-06-05-2022.html,2022,2026-12-14
+F088,Merck KGaA,interim_target,Scope 1+2 -50% by 2030 vs 2020; Scope 3 -52% per EUR value added,"SBTi-validated: Scope 1+2 -50% by 2030 and Scope 3 -52% per euro value added by 2030, base 2020",https://www.emdgroup.com/en/news/science-based-targets-initiative-06-05-2022.html,2022,2026-12-14
+F089,Merck KGaA,sbti_status,validated,SBTi confirmed contribution to 1.5C target (6 May 2022),https://www.emdgroup.com/en/news/science-based-targets-initiative-06-05-2022.html,2022,2026-12-14
+F090,Merck KGaA,progress_pct,60,GHG 2030 target overachieved with 60% reduction for Scope 1+2 vs 2020 (another slide shows -64%),https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2025-q4/us/ESG-Presentation-NA.pdf,2026,2026-12-14
+F091,Merck KGaA,progress_basis,Scope 1+2 vs 2020,Base year 2020,https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2025-q4/us/ESG-Presentation-NA.pdf,2026,2026-12-14
+F092,Merck KGaA,renewable_share_pct,63.9,Purchased electricity from renewable sources 63.9% (2025); 52.2% (2024); target 80% by 2030,https://reports.emdgroup.com/en/annualreport/2025/_assets/downloads/sst-sustainability-statement-emd-ar25.pdf,2026,2026-12-14
+F093,Merck KGaA,lever_ppa,yes,VPPA USA Liberty County Solar (Sep 2025); PPA South Korea signed,https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2025-q4/us/ESG-Presentation-NA.pdf,2026,2026-12-14
+F094,Merck KGaA,disclosure_note,Absolute Scope 3 not published (intensity only); progress shown as -60% and -64% on different slides,ESG presentation reports both figures,https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2025-q4/us/ESG-Presentation-NA.pdf,2026,2026-12-14
+F095,Gedeon Richter,hq,"Budapest, Hungary",Headquartered in Budapest,https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F096,Gedeon Richter,size,"11,603 employees (2023)","Richter Group employees at end of 2023: 11,603",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F097,Gedeon Richter,scope1_t,60777,"Scope 1 GHG emissions 2023: 60,777 t CO2eq",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F098,Gedeon Richter,scope2_mb_t,84557,"Scope 2 GHG emissions 2023: 84,557 t CO2eq (method not stated)",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F099,Gedeon Richter,scope12_t,145334,"Scope 1 60,777 + Scope 2 84,557 = 145,334 t (calculated)",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F100,Gedeon Richter,scope3_t,143779,"Scope 3 GHG emissions 2023: 143,779 t CO2eq",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F101,Gedeon Richter,scope3_coverage,full,Scope 3 total reported (categories not itemised in the summary table),https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F102,Gedeon Richter,ghg_data_year,2023,Sustainability report 2023,https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F103,Gedeon Richter,climate_ambition,Move towards net zero (no target year),"Remaining energy use should be brought closer to net zero emissions, i.e. climate neutrality; no company-specific target year",https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F104,Gedeon Richter,renewable_share_pct,3,Nearly 3% of electricity at Hungarian sites (392 TJ) came from self-produced renewable sources (2023),https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F105,Gedeon Richter,lever_onsite,yes,Solar plants at Dorog and Budapest; phase 2 at Dorog and Debrecen from 2024,https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F106,Gedeon Richter,lever_efficiency,yes,ISO 50001 energy management system; group energy use -2% in 2023,https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F107,Gedeon Richter,disclosure_note,Latest data year used is 2023; Scope 2 method not stated; no SBTi mention,Sustainability report 2023,https://bet.hu/newkibdata/129082790/GedeonRichter_Sustainabilityreport_2023.pdf,2024,2026-12-14
+F108,Krka,hq,"Novo Mesto, Slovenia","Headquarters: Novo Mesto, Slovenia",https://en.wikipedia.org/wiki/Krka_(company),undated,2026-12-14
+F109,Krka,size,"12,810 employees; EUR 1.9bn revenue (2024)","Employees 12,810 (2024); revenue EUR 1.9bn (2024)",https://en.wikipedia.org/wiki/Krka_(company),undated,2026-12-14
+F110,Krka,scope1_t,59917,"Gross Scope 1 GHG emissions: 59,917 t CO2eq (2025 table)",https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F111,Krka,scope2_mb_t,13616,"Gross market-based Scope 2: 13,616 t CO2eq (location-based 41,257)",https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F112,Krka,scope12_t,73533,"Scope 1 and 2 trend: 143,292 (2019) ... 73,533 (2025)",https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F113,Krka,scope3_t,554822,"Total gross Scope 3: 554,822 t CO2eq; first calculated in 2024",https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F114,Krka,scope3_coverage,full,Total gross Scope 3 reported,https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F115,Krka,ghg_data_year,2025,Air emissions page table for 2025,https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F116,Krka,interim_target,Scope 1+2 -48% by 2030 vs 2019,"Scope 1 and 2 carbon footprint reduction vs base year 2019, 2030 target -48% (strategy approved 12 Nov 2025)",https://www.krka.biz/_assets/Summary-of-Strategic-ESG-Goals-1.pdf,2025,2026-12-14
+F117,Krka,sbti_status,not_validated,Strategic ESG goals do not mention SBTi,https://www.krka.biz/_assets/Summary-of-Strategic-ESG-Goals-1.pdf,2025,2026-12-14
+F118,Krka,progress_pct,48.7,"Scope 1+2 143,292 (2019) to 73,533 (2025) = 48.7% reduction (calculated)",https://www.krka.biz/about-us/sustainability/environment/environmental-impact/air-emissions/,undated,2026-12-14
+F119,Krka,progress_basis,Scope 1+2 vs 2019 (calculated),Base year 2019,https://www.krka.biz/_assets/Summary-of-Strategic-ESG-Goals-1.pdf,2025,2026-12-14
+F120,Krka,lever_onsite,yes,In-house solar power station,https://www.krka.biz/about-us/sustainability/environment/energy-and-natural-resources/energy/,undated,2026-12-14
+F121,Krka,lever_efficiency,yes,"ISO 50001 EMS; 2,500 measurement points in AI-based energy efficiency evaluation; waste heat recovery",https://www.krka.biz/about-us/sustainability/environment/energy-and-natural-resources/energy/,undated,2026-12-14
+F122,Krka,disclosure_note,Renewable electricity share not stated (supplier delivers carbon-free electricity since 2021); no net-zero year,Energy page and ESG goals,https://www.krka.biz/about-us/sustainability/environment/energy-and-natural-resources/energy/,undated,2026-12-14
