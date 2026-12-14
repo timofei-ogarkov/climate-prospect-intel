@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    env:
+      # The formula check must run in CI, not be skipped.
+      REQUIRE_LIBREOFFICE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install LibreOffice (headless recalculation)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-calc
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Validate SOURCES.csv
+        run: python src/check_sources.py
+      - name: Build tracker and deck
+        run: |
+          python src/build_tracker.py
+          python src/build_deck.py
+      - name: Tests
+        run: pytest -q
