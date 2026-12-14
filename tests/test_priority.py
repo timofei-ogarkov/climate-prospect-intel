@@ -29,3 +29,16 @@ def test_ranking_is_deterministic():
     a = [s.company for s in rank(score_all())]
     b = [s.company for s in rank(score_all())]
     assert a == b
+
+
+def test_every_top5_and_watch_company_has_an_angle_backed_by_its_own_facts():
+    from facts import load_sources
+    from prioritise import load_angles
+    facts = {r["fact_id"]: r["company"] for r in load_sources()}
+    angles = load_angles()
+    scores = score_all()
+    for name in top(scores) + watch_list(scores):
+        a = angles[name]
+        ids = a["fact_ids"].split(";")
+        assert ids and all(facts.get(i) == name for i in ids), name
+        assert a["conversation"] and a["stakeholder_role"]
